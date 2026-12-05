@@ -29,7 +29,7 @@
         <h3>☆﹕𝙱𝚈𝙵 </h3>
         <ul>
           <li><b>DNI:</b> Racist, Ableist, Homophobic, Proshipper, Darkshipper, Any alike</li>
-          <li><b>IWC:</b> Ppl under 14 or over 20 ,, Unless I've interacted w u first</li>
+          <li><b>IWC:</b> Ppl under 13 or over 20 ,, Unless I've interacted w u first</li>
          </ul>
         <h3>𝙿𝚛𝚎𝚜𝚜 𝚝𝚑𝚎 𝙸𝚌𝚘𝚗𝚜 𝙱𝚎𝚕𝚘𝚠!⠀ ࣪⠀⠀𓏵</h3>
         <ul>
